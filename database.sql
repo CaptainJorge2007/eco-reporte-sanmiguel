@@ -28,5 +28,5 @@ INSERT INTO usuarios (nombre, correo, password, rol) VALUES
 
 INSERT INTO reportes (id_usuario, latitud, longitud, descripcion, estado) VALUES
 (1, -12.0761, -77.0857, 'Acumulación de basura en Av. La Marina', 'pendiente'),
-(1, -12.0789, -77.0821, 'Residuos sólidos en malecón', 'en_proceso'),
+(1, -12.0789, -77.0821, 'Residuos sólidos en malecón de Pedro de Gálvez Egúsquiza', 'en_proceso'),
 (1, -12.0745, -77.0890, 'Basura en paradero de la Panamericana', 'atendido');
